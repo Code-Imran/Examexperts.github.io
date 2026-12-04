@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://examexperts.github.io/sitemap.xml
