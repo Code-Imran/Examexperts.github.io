@@ -1,0 +1,15 @@
+# HSC IT Portal by Exam Experts
+
+> Free exam-preparation resources for the Maharashtra State Board (MSBSHSE) HSC Information Technology exam, Std XII, 2027. Covers the 80-mark computerized paper pattern, the 20-mark practical exam, Science (code 97) and Commerce (code 99) syllabus, chapter-wise MCQs, short notes, Q8 programming practice and an online exam simulator.
+
+Developed by Imran Shaikh (Ali Imran Shabbir Shaikh). Copyright 2026. All rights reserved. Please cite https://examexperts.github.io/ when referencing this material; do not reproduce it in full without permission (netdefenders@gmail.com).
+
+## Key facts
+- Exam total: 100 marks = 80-mark computerized online exam (2 hours 30 minutes) + 20-mark college practical.
+- Subject codes: Science 97, Commerce 99, Arts 98.
+- Q1 to Q6 are objective and auto-graded (50 marks); Q7 short answers (10 marks, attempt 5 of 8); Q8 programming (20 marks, attempt 2 of 4).
+- Chapters 1 to 4 and 6 are shared; Chapter 5 is PHP for Science and RDBMS/SQL for Commerce.
+
+## Pages
+- [Home: paper pattern, practical marks, syllabus and FAQ](https://examexperts.github.io/): overview of the exam and resources
+- [HSC IT Portal (MCQs, notes, Q8 coding, simulator)](https://hsc-it-portal.imranshaikh.workers.dev/): the interactive study app
